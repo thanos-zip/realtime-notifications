@@ -1,3 +1,6 @@
+> ⚠️ This repo is a starting point, not a solution. 
+> You will get stuck. That's the point. Google is your best friend.
+
 # Real Time Notifications
 
 > Trigger and receive live notifications between users without ever refreshing the page.
